@@ -1,0 +1,14 @@
+{
+  "name": "gemini-helium-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible Gemini API verification and thinking-level benchmark for Gemini Helium (gemini-helium)",
+  "scripts": {
+    "guardrails": "node verify_helium.mjs --guardrails-only",
+    "verify": "node verify_helium.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

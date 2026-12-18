@@ -1,0 +1,14 @@
+{
+  "api_version": "v1",
+  "timeout_ms": 180000,
+  "runs_per_level": 4,
+  "helium_model": "gemini-helium",
+  "hydrogen_model": "gemini-4-hydrogen",
+  "neon_model": "gemini-4-neon",
+  "thinking_levels": ["minimal", "low", "medium", "high", "xhigh"],
+  "pricing_per_1m_usd": {
+    "gemini-helium": { "input": 1.50, "cached_input": 0.075, "output": 7.50, "flex_input": 0.75, "flex_output": 3.75 },
+    "gemini-4-hydrogen": { "input": 1.50, "cached_input": 0.075, "output": 7.50 },
+    "gemini-4-neon": { "input": 3.00, "cached_input": 0.15, "output": 15.00 }
+  }
+}
